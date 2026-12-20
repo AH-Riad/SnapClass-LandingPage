@@ -2,8 +2,10 @@
 
 A responsive, Flask-powered landing page for **SnapClass**, an AI-assisted classroom attendance system. The website introduces the platform, highlights its key capabilities, and guides visitors to the separate SnapClass attendance application.
 
-**Attendance application:** https://snapclass.streamlit.app/  
-**Source code:** https://github.com/AH-Riad/SnapClass-LandingPage
+- **Live landing page:** [SnapClass website](https://snap-class-landing-page-coral-eight.vercel.app/)
+- **Live attendance application:** [Open SnapClass](https://snapclass-riad.streamlit.app/)
+- **Landing page source code:** [SnapClass-LandingPage](https://github.com/AH-Riad/SnapClass-LandingPage)
+- **Attendance application source code:** [AI-Attendance-System](https://github.com/AH-Riad/AI-Attendance-System)
 
 > This repository contains the public-facing landing page. The attendance application's face recognition, voice processing, and data-management backend are maintained separately.
 
@@ -122,7 +124,7 @@ The repository includes a `vercel.json` configuration for deploying the Flask ap
 
 The landing page links to the separate SnapClass attendance application:
 
-**[Open SnapClass AI Attendance](https://snapclass.streamlit.app/)**
+**[Open SnapClass AI Attendance](https://snapclass-riad.streamlit.app/)**
 
 ---
 
